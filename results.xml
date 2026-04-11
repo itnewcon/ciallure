@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="6.326845">
+<testsuite name="tests\login.spec.js" timestamp="2026-04-11T11:40:22.425Z" hostname="" tests="1" failures="0" skipped="0" time="2.607" errors="0">
+<testcase name="login success test" classname="tests\login.spec.js" time="2.607">
+</testcase>
+</testsuite>
+</testsuites>
