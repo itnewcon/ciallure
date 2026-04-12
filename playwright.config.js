@@ -2,8 +2,9 @@ const { defineConfig } = require('@playwright/test');
     module.exports = defineConfig({
     use: {
         headless: true,
-        screenshot: 'only-on-failure',
-        video: 'retain-on-failure',
+        screenshot: 'on',
+        video: 'on',
+        trace:'on'
     },
     reporter: [
         ['list'],
