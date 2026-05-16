@@ -1,6 +1,15 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="6.326845">
-<testsuite name="tests\login.spec.js" timestamp="2026-04-11T11:40:22.425Z" hostname="" tests="1" failures="0" skipped="0" time="2.607" errors="0">
-<testcase name="login success test" classname="tests\login.spec.js" time="2.607">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="10.088588">
+<testsuite name="tests\login.spec.js" timestamp="2026-05-09T06:16:22.653Z" hostname="" tests="1" failures="0" skipped="0" time="2.489" errors="0">
+<testcase name="login success test" classname="tests\login.spec.js" time="2.489">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\tests-login-login-success-test\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\tests-login-login-success-test\video.webm]]
+
+[[ATTACHMENT|test-results\tests-login-login-success-test\trace.zip]]
+]]>
+</system-out>
 </testcase>
 </testsuite>
 </testsuites>
