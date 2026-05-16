@@ -39,7 +39,7 @@ jobs:
         if: always()
         run: |
           echo "===== allure-results folder ====="
-          ls -R allure-results || echo "❌ allure-results NOT FOUND"
+          ls -R allure-results || echo "allure-results NOT FOUND"
 
       # Upload Playwright HTML report
       - name: Upload Playwright HTML Report
